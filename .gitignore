@@ -1,0 +1,7 @@
+# NetBeans: configuración local de cada computadora
+nbproject/private/
+# Dependencias y archivos temporales
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
