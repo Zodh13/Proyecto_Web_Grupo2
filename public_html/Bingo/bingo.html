@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Sala de Bingo Royal: modalidades, premios y horarios de partidas.">
+        <meta name="keywords" content="bingo, apuestas, carreras, deportes, casino virtual">
+        <meta name="author" content="Equipo Bingo y Apuestas Royal">
+        <meta name="theme-color" content="#160a20">
+        <title>Sala de Bingo - Bingo y Apuestas Royal</title>
+        <link rel="icon" type="image/svg+xml" href="../IMG/ICONOS/favicon.svg">
+        <link rel="stylesheet" href="../CSS/estilos.css">
+    </head>
+
+    <body id="arriba">
+        <!-- Reproductor de audio flotante -->
+        <div class="audio-flotante-fijo">
+            <span>&#9835; Royal</span>
+            <audio controls loop>
+                <source src="../AUDIO/casino_theme.mp3" type="audio/mpeg">
+                Tu navegador no puede reproducir este audio.
+            </audio>
+        </div>
+
+        <!-- Barra superior informativa -->
+        <div class="barra-superior">
+            <div class="contenedor">
+                <p><img src="../IMG/ICONOS/telefono.svg" alt="" class="icono-texto">(054) 123-4567</p>
+                <p><img src="../IMG/ICONOS/correo.svg" alt="" class="icono-texto">contacto@royal.pe</p>
+                <p>Atención: Lunes a Domingo de 10:00 a 23:00</p>
+                <p class="edad">+18</p>
+            </div>
+        </div>
+
+        <!-- ENCABEZADO -->
+        <header>
+            <div class="cabecera">
+                <a href="../Main/index.html"><img src="../IMG/ICONOS/corona.svg" alt="Logo Royal" class="logo"></a>
+                <div>
+                    <h1>BINGO Y APUESTAS ROYAL</h1>
+                    <p>La emoción comienza aquí</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- MENÚ DE NAVEGACIÓN (responsivo; el botón hamburguesa lo controla JS/menu.js) -->
+        <nav>
+            <div class="nav-contenedor">
+                <!-- Punto (o): botón hamburguesa controlado por JS/menu.js -->
+                <button type="button" id="btn-menu" class="boton-hamburguesa" aria-expanded="false" aria-controls="menu-principal"><span class="lineas"></span> <span class="texto-boton">MENÚ</span></button>
+                <ul class="menu-navegacion" id="menu-principal">
+                <li><a href="../Main/index.html">Inicio</a></li>
+                <li>
+                    <a href="../Bingo/bingo.html" class="activo">Bingo <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Bingo/bingo.html">Sala de Bingo</a></li>
+                        <li><a href="../Bingo/pedir-bingo.html">Pedir Bingo (tarjeta)</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="../Apuestas/deportes.html">Apuestas <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Apuestas/deportes.html">Deportes</a></li>
+                        <li><a href="../Apuestas/apostar-deportes.html">Apostar en Deportes</a></li>
+                        <li><a href="../Apuestas/carreras.html">Carreras</a></li>
+                        <li><a href="../Apuestas/apostar-carreras.html">Apostar en Carreras</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Main/promociones.html">Promociones</a></li>
+                <li><a href="../Main/galeria.html">Galería</a></li>
+                <li><a href="../Main/blog.html">Blog</a></li>
+                <li>
+                    <a href="../Main/nosotros.html">Nosotros <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Main/nosotros.html">Quiénes somos</a></li>
+                        <li><a href="../Main/frames.html">Vista con Frames</a></li>
+                        <li><a href="../Main/soporte.html">Soporte técnico</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="../Main/contacto.html">Contacto <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Main/contacto.html">Formulario de contacto</a></li>
+                        <li><a href="../Main/reclamos.html">Libro de Reclamaciones</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="../Main/login.html">Mi Cuenta <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Main/login.html">Iniciar Sesión</a></li>
+                        <li><a href="../Main/registro.html">Registro de Clientes</a></li>
+                    </ul>
+                </li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="migas">
+            <a href="../Main/index.html">Inicio</a>
+            <span>Bingo</span>
+        </div>
+
+        <!-- CUERPO -->
+        <main>
+
+            <section class="hero hero-bingo hero-chico">
+                <div class="hero-contenido">
+                    <span class="insignia insignia-roja en-vivo">&#9679; Próxima partida 20:00</span>
+                    <h2>Sala de Bingo Royal</h2>
+                    <p>Participa en partidas especiales y disfruta de diferentes premios.</p>
+                    <div class="hero-botones">
+                        <a href="../Bingo/pedir-bingo.html" class="boton-dorado">PEDIR BINGO</a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="layout-lateral">
+                <section class="seccion">
+                    <h2 class="titulo-seccion">Premios del Bingo</h2>
+                    <div class="contenedor-tabla">
+                        <table>
+                            <caption>Tabla de premios por modalidad</caption>
+                            <thead>
+                                <tr><th>Modalidad</th><th>Descripción</th><th>Premio</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Línea</th><td>Completar una fila horizontal</td><td><span class="cuota">S/ 50</span></td></tr>
+                                <tr><th scope="row">Doble línea</th><td>Completar dos filas</td><td><span class="cuota">S/ 100</span></td></tr>
+                                <tr><th scope="row">Cuatro esquinas</th><td>Marcar las 4 esquinas</td><td><span class="cuota">S/ 80</span></td></tr>
+                                <tr><th scope="row">Bingo completo</th><td>Marcar toda la tarjeta</td><td><span class="cuota">S/ 500</span></td></tr>
+                            </tbody>
+                            <tfoot>
+                                <tr><td colspan="3">Premio acumulado actual: S/ 2 450</td></tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+                    <h3>¿Cómo se juega?</h3>
+                    <ol class="pasos">
+                        <li><strong>Compra tu tarjeta</strong>Cada tarjeta tiene 24 números y un espacio libre.</li>
+                        <li><strong>Escucha los números</strong>Se sortean bolas del 1 al 75.</li>
+                        <li><strong>Marca y grita ¡BINGO!</strong>Completa la figura antes que los demás.</li>
+                    </ol>
+                </section>
+
+                <aside class="lateral">
+                    <div class="caja-lateral">
+                        <h3><img src="../IMG/ICONOS/bola-bingo.svg" alt="">Horario de partidas</h3>
+                        <div class="contenedor-tabla">
+                            <table class="tabla-horario">
+                                <thead><tr><th>Sala</th><th>Hora</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Clásica</td><td>18:00</td></tr>
+                                    <tr><td>Relámpago</td><td>19:00</td></tr>
+                                    <tr><td>Royal</td><td>20:00</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="caja-lateral">
+                        <h3><img src="../IMG/ICONOS/trofeo.svg" alt="">Último ganador</h3>
+                        <p>Usuario <strong>Royal_*** </strong> ganó <mark>S/ 500</mark> en la sala Royal.</p>
+                    </div>
+                </aside>
+            </div>
+
+            <section class="seccion">
+                <h2 class="titulo-seccion">Galería de la sala</h2>
+                <div class="dos-columnas">
+                    <figure>
+                        <img src="../IMG/Bingo.jpg" alt="Sala de Bingo" class="imagen">
+                        <figcaption>Sala de Bingo Royal</figcaption>
+                    </figure>
+                    <div>
+                        <p>Nuestra sala virtual cuenta con <strong>tres modalidades</strong> de juego y premios que se acumulan cada semana.</p>
+                        <ul class="lista-detalle">
+                            <li>Tarjetas interactivas que se marcan con un clic.</li>
+                            <li>Partidas diarias desde las 18:00.</li>
+                            <li>Premios acumulados los viernes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+            <div class="pie-grid">
+                <div>
+                    <div class="pie-marca">
+                        <img src="../IMG/ICONOS/corona.svg" alt="Logo Royal">
+                        <strong>Bingo y Apuestas Royal</strong>
+                    </div>
+                    <p>Centro de entretenimiento virtual con bingo, apuestas deportivas y carreras.<br>
+                    Juega con responsabilidad.</p>
+                    <a href="../Main/reclamos.html" class="libro-reclamos"><img src="../IMG/ICONOS/reclamo.svg" alt="">Libro de Reclamaciones</a>
+                    <div class="redes-sociales" aria-label="Síguenos en redes sociales">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="Facebook"><img src="../IMG/ICONOS/red-comunidad.svg" alt="">Facebook</a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="Instagram"><img src="../IMG/ICONOS/red-camara.svg" alt="">Instagram</a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="TikTok"><img src="../IMG/ICONOS/red-musica.svg" alt="">TikTok</a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="YouTube"><img src="../IMG/ICONOS/play.svg" alt="">YouTube</a>
+                        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="WhatsApp"><img src="../IMG/ICONOS/red-chat.svg" alt="">WhatsApp</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Juegos</h4>
+                    <ul>
+                        <li><a href="../Bingo/bingo.html">Sala de Bingo</a></li>
+                        <li><a href="../Apuestas/deportes.html">Apuestas Deportivas</a></li>
+                        <li><a href="../Apuestas/carreras.html">Carreras Virtuales</a></li>
+                        <li><a href="../Main/promociones.html">Promociones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="../Main/nosotros.html">Nosotros</a></li>
+                        <li><a href="../Main/galeria.html">Galería multimedia</a></li>
+                        <li><a href="../Main/blog.html">Blog</a></li>
+                        <li><a href="../Main/contacto.html">Contacto</a></li>
+                        <li><a href="../Main/registro.html">Registro</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><img src="../IMG/ICONOS/ubicacion.svg" alt="" class="icono-texto">Av. Tacna y Arica, Arequipa</li>
+                        <li><img src="../IMG/ICONOS/telefono.svg" alt="" class="icono-texto">(054) 123-4567</li>
+                        <li><img src="../IMG/ICONOS/correo.svg" alt="" class="icono-texto">contacto@royal.pe</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pie-inferior">
+                <p>&copy; 2026 Bingo y Apuestas Royal | Todos los derechos reservados</p>
+            </div>
+        </footer>
+
+        <a href="#arriba" class="volver-arriba" title="Volver arriba">&#8593;</a>
+        <!-- Tercera entrega: JavaScript en archivos externos (carpeta JS/) -->
+        <script src="../JS/menu.js"></script>
+        <script src="../JS/navegacion.js"></script>
+        <script src="../JS/multimedia.js"></script>
+        <script src="../JS/interaccion.js"></script>
+    </body>
+</html>

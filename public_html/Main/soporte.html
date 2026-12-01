@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Soporte técnico de Bingo y Apuestas Royal: revisa si tu dispositivo y tu conexión están listos para jugar.">
+        <meta name="keywords" content="bingo, apuestas, carreras, deportes, casino virtual">
+        <meta name="author" content="Equipo Bingo y Apuestas Royal">
+        <meta name="theme-color" content="#160a20">
+        <title>Soporte técnico - Bingo y Apuestas Royal</title>
+        <link rel="icon" type="image/svg+xml" href="../IMG/ICONOS/favicon.svg">
+        <link rel="stylesheet" href="../CSS/estilos.css">
+    </head>
+
+    <body id="arriba">
+        <!-- Reproductor de audio flotante -->
+        <div class="audio-flotante-fijo">
+            <span>&#9835; Royal</span>
+            <audio controls loop>
+                <source src="../AUDIO/casino_theme.mp3" type="audio/mpeg">
+                Tu navegador no puede reproducir este audio.
+            </audio>
+        </div>
+
+        <!-- Barra superior informativa -->
+        <div class="barra-superior">
+            <div class="contenedor">
+                <p><img src="../IMG/ICONOS/telefono.svg" alt="" class="icono-texto">(054) 123-4567</p>
+                <p><img src="../IMG/ICONOS/correo.svg" alt="" class="icono-texto">contacto@royal.pe</p>
+                <p>Atención: Lunes a Domingo de 10:00 a 23:00</p>
+                <p class="edad">+18</p>
+            </div>
+        </div>
+
+        <!-- ENCABEZADO -->
+        <header>
+            <div class="cabecera">
+                <a href="../Main/index.html"><img src="../IMG/ICONOS/corona.svg" alt="Logo Royal" class="logo"></a>
+                <div>
+                    <h1>BINGO Y APUESTAS ROYAL</h1>
+                    <p>Bingo, deportes y carreras en un solo lugar</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- MENÚ DE NAVEGACIÓN (responsivo; el botón hamburguesa lo controla JS/menu.js) -->
+        <nav>
+            <div class="nav-contenedor">
+                <!-- Punto (o): botón hamburguesa controlado por JS/menu.js -->
+                <button type="button" id="btn-menu" class="boton-hamburguesa" aria-expanded="false" aria-controls="menu-principal"><span class="lineas"></span> <span class="texto-boton">MENÚ</span></button>
+                <ul class="menu-navegacion" id="menu-principal">
+                <li><a href="../Main/index.html">Inicio</a></li>
+                <li>
+                    <a href="../Bingo/bingo.html">Bingo <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Bingo/bingo.html">Sala de Bingo</a></li>
+                        <li><a href="../Bingo/pedir-bingo.html">Pedir Bingo (tarjeta)</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="../Apuestas/deportes.html">Apuestas <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Apuestas/deportes.html">Deportes</a></li>
+                        <li><a href="../Apuestas/apostar-deportes.html">Apostar en Deportes</a></li>
+                        <li><a href="../Apuestas/carreras.html">Carreras</a></li>
+                        <li><a href="../Apuestas/apostar-carreras.html">Apostar en Carreras</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Main/promociones.html">Promociones</a></li>
+                <li><a href="../Main/galeria.html">Galería</a></li>
+                <li><a href="../Main/blog.html">Blog</a></li>
+                <li>
+                    <a href="../Main/nosotros.html" class="activo">Nosotros <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Main/nosotros.html">Quiénes somos</a></li>
+                        <li><a href="../Main/frames.html">Vista con Frames</a></li>
+                        <li><a href="../Main/soporte.html">Soporte técnico</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="../Main/contacto.html">Contacto <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Main/contacto.html">Formulario de contacto</a></li>
+                        <li><a href="../Main/reclamos.html">Libro de Reclamaciones</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="../Main/login.html">Mi Cuenta <span class="flecha">&#9660;</span></a>
+                    <ul class="submenu">
+                        <li><a href="../Main/login.html">Iniciar Sesión</a></li>
+                        <li><a href="../Main/registro.html">Registro de Clientes</a></li>
+                    </ul>
+                </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- CUERPO -->
+        <div class="migas">
+            <a href="../Main/index.html">Inicio</a>
+            <span>Soporte técnico</span>
+        </div>
+
+        <main>
+            <!-- Punto (n): DOM y propiedades de navegación. JS/navegacion.js llena
+                 las tablas con window, location, history, navigator y screen. -->
+            <section class="hero hero-promos hero-chico">
+                <div class="hero-contenido">
+                    <span class="insignia insignia-roja">&#128736; Centro de ayuda</span>
+                    <h2>Soporte técnico</h2>
+                    <p>Revisa en segundos si tu dispositivo y tu conexión están listos para jugar en Royal.</p>
+                </div>
+            </section>
+
+            <div id="panel-navegacion">
+                <section class="seccion texto-centro">
+                    <h2 class="titulo-seccion">Estado de tu dispositivo</h2>
+                    <div id="veredicto-soporte" class="veredicto-soporte" aria-live="polite"></div>
+                    <div class="grupo-botones grupo-centrado">
+                        <button type="button" class="boton-dorado" data-accion="actualizar">Volver a revisar</button>
+                        <button type="button" class="boton" data-accion="copiar-ua">Copiar datos para soporte</button>
+                    </div>
+                </section>
+
+                <div class="dos-columnas">
+                    <section class="seccion" id="seccion-window">
+                        <h2 class="titulo-seccion">Tu ventana</h2>
+                        <div class="contenedor-tabla">
+                            <table class="tabla-propiedades">
+                                <thead><tr><th>Dato</th><th>Tu valor</th><th>Detalle</th></tr></thead>
+                                <tbody id="tabla-window"></tbody>
+                            </table>
+                        </div>
+                        <div class="grupo-botones">
+                            <button type="button" class="boton" data-accion="abrir-emergente">Ver términos en otra ventana</button>
+                            <button type="button" class="boton" data-accion="cerrar-emergente">Cerrar esa ventana</button>
+                            <button type="button" class="boton" data-accion="imprimir">Imprimir esta página</button>
+                            <button type="button" class="boton" data-accion="bajar">Bajar</button>
+                        </div>
+                    </section>
+
+                    <section class="seccion" id="seccion-screen">
+                        <h2 class="titulo-seccion">Tu pantalla</h2>
+                        <div class="contenedor-tabla">
+                            <table class="tabla-propiedades">
+                                <thead><tr><th>Dato</th><th>Tu valor</th><th>Detalle</th></tr></thead>
+                                <tbody id="tabla-screen"></tbody>
+                            </table>
+                        </div>
+                        <p class="texto-tenue">Tamaño de tu ventana comparado con tu pantalla:</p>
+                        <div id="dibujo-pantalla" class="dibujo-pantalla">
+                            <div id="dibujo-ventana" class="dibujo-ventana"></div>
+                        </div>
+                    </section>
+                </div>
+
+                <section class="seccion" id="seccion-location">
+                    <h2 class="titulo-seccion">Dirección de la página</h2>
+                    <div class="contenedor-tabla">
+                        <table class="tabla-propiedades">
+                            <thead><tr><th>Dato</th><th>Tu valor</th><th>Detalle</th></tr></thead>
+                            <tbody id="tabla-location"></tbody>
+                        </table>
+                    </div>
+                    <div class="grupo-botones">
+                        <button type="button" class="boton" data-accion="cambiar-hash">Ir a "Tu navegación"</button>
+                        <button type="button" class="boton" data-accion="agregar-parametro">Generar código de atención</button>
+                        <button type="button" class="boton" data-accion="recargar">Recargar página</button>
+                        <button type="button" class="boton" data-accion="ir-inicio">Ir al inicio</button>
+                        <button type="button" class="boton" data-accion="reemplazar">Salir al inicio</button>
+                    </div>
+                </section>
+
+                <div class="dos-columnas">
+                    <section class="seccion" id="seccion-history">
+                        <h2 class="titulo-seccion">Tu navegación</h2>
+                        <div class="contenedor-tabla">
+                            <table class="tabla-propiedades">
+                                <thead><tr><th>Dato</th><th>Tu valor</th><th>Detalle</th></tr></thead>
+                                <tbody id="tabla-history"></tbody>
+                            </table>
+                        </div>
+                        <div class="grupo-botones">
+                            <button type="button" class="boton" data-accion="atras">&#8592; Atrás</button>
+                            <button type="button" class="boton" data-accion="adelante">Adelante &#8594;</button>
+                            <button type="button" class="boton" data-accion="atras-dos">Retroceder 2 páginas</button>
+                            <button type="button" class="boton" data-accion="push-state">Guardar este paso</button>
+                        </div>
+                    </section>
+
+                    <section class="seccion" id="seccion-navigator">
+                        <h2 class="titulo-seccion">Tu navegador</h2>
+                        <div class="contenedor-tabla">
+                            <table class="tabla-propiedades">
+                                <thead><tr><th>Dato</th><th>Tu valor</th><th>Detalle</th></tr></thead>
+                                <tbody id="tabla-navigator"></tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <aside class="aviso aviso-info">
+                <p><strong>¿Sigues con problemas?</strong> Escríbenos desde <a href="../Main/contacto.html">Contacto</a> y pega los datos copiados con el botón "Copiar datos para soporte". Esta revisión se hace solo en tu dispositivo: no enviamos tu información a ningún servidor.</p>
+            </aside>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+            <div class="pie-grid">
+                <div>
+                    <div class="pie-marca">
+                        <img src="../IMG/ICONOS/corona.svg" alt="Logo Royal">
+                        <strong>Bingo y Apuestas Royal</strong>
+                    </div>
+                    <p>Centro de entretenimiento virtual con bingo, apuestas deportivas y carreras.<br>
+                    Juega con responsabilidad.</p>
+                    <a href="../Main/reclamos.html" class="libro-reclamos"><img src="../IMG/ICONOS/reclamo.svg" alt="">Libro de Reclamaciones</a>
+                    <div class="redes-sociales" aria-label="Síguenos en redes sociales">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="Facebook"><img src="../IMG/ICONOS/red-comunidad.svg" alt="">Facebook</a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="Instagram"><img src="../IMG/ICONOS/red-camara.svg" alt="">Instagram</a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="TikTok"><img src="../IMG/ICONOS/red-musica.svg" alt="">TikTok</a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="YouTube"><img src="../IMG/ICONOS/play.svg" alt="">YouTube</a>
+                        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" class="red-social" title="WhatsApp"><img src="../IMG/ICONOS/red-chat.svg" alt="">WhatsApp</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Juegos</h4>
+                    <ul>
+                        <li><a href="../Bingo/bingo.html">Sala de Bingo</a></li>
+                        <li><a href="../Apuestas/deportes.html">Apuestas Deportivas</a></li>
+                        <li><a href="../Apuestas/carreras.html">Carreras Virtuales</a></li>
+                        <li><a href="../Main/promociones.html">Promociones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="../Main/nosotros.html">Nosotros</a></li>
+                        <li><a href="../Main/galeria.html">Galería multimedia</a></li>
+                        <li><a href="../Main/blog.html">Blog</a></li>
+                        <li><a href="../Main/contacto.html">Contacto</a></li>
+                        <li><a href="../Main/registro.html">Registro</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><img src="../IMG/ICONOS/ubicacion.svg" alt="" class="icono-texto">Av. Tacna y Arica, Arequipa</li>
+                        <li><img src="../IMG/ICONOS/telefono.svg" alt="" class="icono-texto">(054) 123-4567</li>
+                        <li><img src="../IMG/ICONOS/correo.svg" alt="" class="icono-texto">contacto@royal.pe</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pie-inferior">
+                <p>&copy; 2026 Bingo y Apuestas Royal | Todos los derechos reservados</p>
+            </div>
+        </footer>
+
+        <a href="#arriba" class="volver-arriba" title="Volver arriba">&#8593;</a>
+        <!-- Tercera entrega: JavaScript en archivos externos (carpeta JS/) -->
+        <script src="../JS/menu.js"></script>
+        <script src="../JS/navegacion.js"></script>
+        <script src="../JS/multimedia.js"></script>
+        <script src="../JS/interaccion.js"></script>
+    </body>
+</html>
